@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ReferenceGroup xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" ID="2f5632b4-c0e5-4c3b-9285-dead70ea7899" xmlns="urn:schemas-microsoft-com:xml-wcfservicemap">
+  <ClientOptions>
+    <GenerateAsynchronousMethods>false</GenerateAsynchronousMethods>
+    <GenerateTaskBasedAsynchronousMethod>true</GenerateTaskBasedAsynchronousMethod>
+    <EnableDataBinding>true</EnableDataBinding>
+    <ExcludedTypes />
+    <ImportXmlTypes>false</ImportXmlTypes>
+    <GenerateInternalTypes>false</GenerateInternalTypes>
+    <GenerateMessageContracts>false</GenerateMessageContracts>
+    <NamespaceMappings />
+    <CollectionMappings />
+    <GenerateSerializableTypes>true</GenerateSerializableTypes>
+    <Serializer>Auto</Serializer>
+    <UseSerializerForFaults>true</UseSerializerForFaults>
+    <ReferenceAllAssemblies>true</ReferenceAllAssemblies>
+    <ReferencedAssemblies />
+    <ReferencedDataContractTypes />
+    <ServiceContractMappings />
+  </ClientOptions>
+  <MetadataSources>
+    <MetadataSource Address="https://opaoweb-01.assessororleans.gov/iasworld_mt/Maintain/Services/data/2011/09/Transaction.svc" Protocol="http" SourceId="1" />
+  </MetadataSources>
+  <Metadata>
+    <MetadataFile FileName="Transaction.disco" MetadataType="Disco" ID="85c1f536-e534-469c-b6cd-7a9d36bb9f99" SourceId="1" SourceUrl="https://opaoweb-01.assessororleans.gov/iasworld_mt/Maintain/Services/data/2011/09/Transaction.svc?disco" />
+    <MetadataFile FileName="Transaction.xsd" MetadataType="Schema" ID="2a0a1515-bfbc-4241-aaaf-4b7dfda1629d" SourceId="1" SourceUrl="https://opaoweb-01.assessororleans.gov/iasworld_mt/Maintain/Services/data/2011/09/Transaction.svc?xsd=xsd2" />
+    <MetadataFile FileName="Transaction1.xsd" MetadataType="Schema" ID="05b1d3df-ea64-4547-a84a-1893939e0c90" SourceId="1" SourceUrl="https://opaoweb-01.assessororleans.gov/iasworld_mt/Maintain/Services/data/2011/09/Transaction.svc?xsd=xsd0" />
+    <MetadataFile FileName="Transaction2.xsd" MetadataType="Schema" ID="e74ec028-93c1-4b11-8bd7-330a75840a37" SourceId="1" SourceUrl="https://opaoweb-01.assessororleans.gov/iasworld_mt/Maintain/Services/data/2011/09/Transaction.svc?xsd=xsd1" />
+    <MetadataFile FileName="Transaction3.xsd" MetadataType="Schema" ID="19bb4b6b-c0aa-4800-b910-2c67c8a22d14" SourceId="1" SourceUrl="https://opaoweb-01.assessororleans.gov/iasworld_mt/Maintain/Services/data/2011/09/Transaction.svc?xsd=xsd3" />
+    <MetadataFile FileName="Transaction.wsdl" MetadataType="Wsdl" ID="762ab399-39a7-4181-aaa4-39d735f590ec" SourceId="1" SourceUrl="https://opaoweb-01.assessororleans.gov/iasworld_mt/Maintain/Services/data/2011/09/Transaction.svc?wsdl" />
+  </Metadata>
+  <Extensions>
+    <ExtensionFile FileName="configuration91.svcinfo" Name="configuration91.svcinfo" />
+    <ExtensionFile FileName="configuration.svcinfo" Name="configuration.svcinfo" />
+  </Extensions>
+</ReferenceGroup>

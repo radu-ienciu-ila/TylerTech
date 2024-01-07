@@ -1,0 +1,1 @@
+{"Error One": {"Errors": "No AEDIT entry exists for COMNT CODE (COMNT:CODE:DEMO)"},"Error Two": {"Warnings":"CALCLAND.READMOD:NO LAND MODEL FOR  Nbhd=EXEMPT Ltype=S Code=1 Nmod=0 Modz=0 loc=0 st=0 ut=0 nmod="},"Error Three": {"Warnings":"CALCOBY.CHECK_AREA:Area is not within the allowed sizes, must be between 150 and 5000 for CARD: 1, LINE#: 6, CODE: PS1"}}

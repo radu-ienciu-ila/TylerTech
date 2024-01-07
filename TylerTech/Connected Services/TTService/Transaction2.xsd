@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:tns="http://schemas.datacontract.org/2004/07/Tyler.Maintain.TransFramework" elementFormDefault="qualified" targetNamespace="http://schemas.datacontract.org/2004/07/Tyler.Maintain.TransFramework" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:import schemaLocation="https://opaoweb-01.assessororleans.gov/iaswork_mt/Maintain/Services/data/2011/09/Transaction.svc?xsd=xsd1" namespace="http://schemas.microsoft.com/2003/10/Serialization/" />
+  <xs:import schemaLocation="https://opaoweb-01.assessororleans.gov/iaswork_mt/Maintain/Services/data/2011/09/Transaction.svc?xsd=xsd3" namespace="http://schemas.microsoft.com/2003/10/Serialization/Arrays" />
+  <xs:simpleType name="TransactionSubmitMode">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="Validate" />
+      <xs:enumeration value="Commit" />
+      <xs:enumeration value="Save" />
+      <xs:enumeration value="ForceCommit">
+        <xs:annotation>
+          <xs:appinfo>
+            <EnumerationValue xmlns="http://schemas.microsoft.com/2003/10/Serialization/">4</EnumerationValue>
+          </xs:appinfo>
+        </xs:annotation>
+      </xs:enumeration>
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:element name="TransactionSubmitMode" nillable="true" type="tns:TransactionSubmitMode" />
+  <xs:complexType name="TransactionSubmitResponse">
+    <xs:sequence>
+      <xs:element xmlns:q1="http://schemas.microsoft.com/2003/10/Serialization/Arrays" minOccurs="0" name="Errors" nillable="true" type="q1:ArrayOfstring" />
+      <xs:element minOccurs="0" name="SubjectId" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="TransactionId" type="xs:int" />
+      <xs:element xmlns:q2="http://schemas.microsoft.com/2003/10/Serialization/Arrays" minOccurs="0" name="Warnings" nillable="true" type="q2:ArrayOfstring" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="TransactionSubmitResponse" nillable="true" type="tns:TransactionSubmitResponse" />
+  <xs:complexType name="TransactionGetRequest">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="IncludeDeactivatedRecords" type="xs:boolean" />
+      <xs:element minOccurs="0" name="IncludeHistoryRecords" type="xs:boolean" />
+      <xs:element minOccurs="0" name="IncludeNullFields" type="xs:boolean" />
+      <xs:element minOccurs="0" name="Jurisdiction" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="SubjectId" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="TaxYear" type="xs:int" />
+      <xs:element minOccurs="0" name="TransactionName" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="TransactionGetRequest" nillable="true" type="tns:TransactionGetRequest" />
+</xs:schema>

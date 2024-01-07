@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<discovery xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://schemas.xmlsoap.org/disco/">
+  <contractRef ref="https://opaoweb-01.assessororleans.gov/iaswork_mt/Maintain/Services/data/2011/09/Transaction.svc?wsdl" docRef="https://opaoweb-01.assessororleans.gov/iaswork_mt/Maintain/Services/data/2011/09/Transaction.svc" xmlns="http://schemas.xmlsoap.org/disco/scl/" />
+</discovery>

@@ -1,0 +1,40 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<PRC version="1.2">
+	<INFO>
+		<TRANS_NAME>CAMA_COMBINED</TRANS_NAME>
+		<JUR>9</JUR>
+		<TAXYR>2024</TAXYR>
+		<PARID>1-ACADIANAPL</PARID>
+		<PARAMETERS>
+			<JUR>9</JUR>
+			<TAXYR>2024</TAXYR>
+			<PARID>1-ACADIANAPL</PARID>
+		</PARAMETERS>
+	</INFO>
+	<PROPERTY>
+		<ADDNS>
+			<ADDN id="1">
+				<JUR>9</JUR>
+				<TAXYR>2024</TAXYR>
+				<PARID>1-ACADIANAPL</PARID>
+				<CUR>Y</CUR>
+				<CARD>1</CARD>
+				<area>120</area>
+				<first>24</first>
+				<lline>0</lline>
+				<rectype>R</rectype>
+			</ADDN>
+		</ADDNS>
+		<DWELDATS>
+			<DWELDAT>
+				<JUR>9</JUR>
+				<TAXYR>2024</TAXYR>
+				<PARID>1-ACADIANAPL</PARID>
+				<CUR>Y</CUR>
+				<CARD>1</CARD>
+				<bsmtcar>1</bsmtcar>
+				<EFFYR>1995</EFFYR>
+			</DWELDAT>
+		</DWELDATS>
+	</PROPERTY>
+</PRC>
